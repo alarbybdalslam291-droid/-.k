@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى حبيبتي ❤️</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#000000">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="love.png" type="image/-icon">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff4d88,#6a11cb);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:5rem;
+margin-bottom:20px;
+animation:pulse 2s infinite;
+}
+
+header p{
+font-size:1.4rem;
+max-width:800px;
+line-height:2;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 40px;
+background:white;
+color:#ff4d88;
+border:none;
+border-radius:50px;
+font-size:1.1rem;
+cursor:pointer;
+font-weight:bold;
+}
+
+@keyframes pulse{
+50%{transform:scale(1.05);}
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+font-size:3rem;
+text-align:center;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.message{
+background:rgba(255,255,255,.12);
+padding:40px;
+border-radius:25px;
+line-height:2;
+font-size:1.2rem;
+}
+
+.counter{
+font-size:4rem;
+text-align:center;
+font-weight:bold;
+margin-top:30px;
+}
+
+footer{
+text-align:center;
+padding:50px;
+background:#111;
+}
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:fall linear forwards;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+<header>
+<h1>❤️ إلى حبيبتي ❤️</h1>
+<p>
+هذا الموقع صمم خصيصًا لكِ، لأنكِ أجمل شيء في حياتي.
+كل كلمة هنا تخرج من القلب.
+</p>
+
+<button class="btn" onclick="showLove()">
+اضغطي هنا ❤️
+</button>
+</header>
+
+<section>
+<h2 class="title">لماذا أحبك؟</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>ابتسامتك</h3>
+<p>لأنها تجعل يومي أفضل دائمًا.</p>
+</div>
+
+<div class="card">
+<h3>طيبتك</h3>
+<p>لأن قلبك جميل بطريقة لا توصف.</p>
+</div>
+
+<div class="card">
+<h3>وجودك</h3>
+<p>لأن الحياة معك أجمل.</p>
+</div>
+
+<div class="card">
+<h3>ضحكتك</h3>
+<p>هي الموسيقى المفضلة لدي.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">رسالة من القلب</h2>
+
+<div class="message">
+أحبك أكثر مما تستطيع الكلمات وصفه.
+كل يوم يمر يجعلني أكتشف سببًا جديدًا لأحبك أكثر.
+أنتِ الأمان والسعادة والراحة وكل الأشياء الجميلة التي تمنيتها يومًا.
+❤️
+</div>
+</section>
+
+ <section>
+<h2 class="title">عداد الحب</h2>
+<div class="counter" id="days">0يوم ❤️
+</div>
+</section> 
+
+<section>
+<h2 class="title">معرض الذكريات</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/500/500?1">
+<img src="https://picsum.photos/500/500?2">
+<img src="https://picsum.photos/500/500?3">
+<img src="https://picsum.photos/500/500?4">
+<img src="https://picsum.photos/500/500?5">
+<img src="https://picsum.photos/500/500?6">
+
+</div>
+</section>
+
+<section>
+<h2 class="title">10 سبب أحبك من أجله</h2>
+
+<div class="cards">
+
+<div class="card">1- لأنك مميزة.</div>
+<div class="card">2- لأنك جميلة.</div>
+<div class="card">3- لأنك طيبة.</div>
+<div class="card">4- لأنك صادقة.</div>
+<div class="card">5- لأنك تجعلين يومي أجمل.</div>
+<div class="card">6- لأنك تفهمينني.</div>
+<div class="card">7- لأنك تهتمين بي.</div>
+<div class="card">8- لأنك تجعلينني أبتسم.</div>
+<div class="card">9- لأنك رائعة.</div>
+<div class="card">10- لأنك أنتِ.</div>
+
+</div>
+</section>
+
+<footer>
+
+<h2>❤️ أحبك دائمًا ❤️</h2>
+
+<p>
+صنع خصيصًا لأجمل فتاة في العالم
+</p>
+
+</footer>
+
+<script>
+
+function showLove(){
+alert("أحبك أكثر كل يوم ❤️");
+}
+
+const startDate=new Date("2026-04-11");
+
+function updateCounter(){
+
+const now=new Date();
+
+const diff=now-startDate;
+
+const days=Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("days").innerText=
+days+" يوم ❤️";
+
+}
+
+updateCounter();
+
+setInterval(updateCounter,1000);
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(Math.random()*5+5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ========================= -->
+<!-- رسائل مخفية -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">رسائل خاصة لكِ ❤️</h2>
+
+<div class="cards">
+
+<div class="card" onclick="openMessage(this)">
+اضغطي لقراءة الرسالة 1
+<p hidden>
+أنتِ أجمل صدفة حدثت في حياتي.
+</p>
+</div>
+
+<div class="card" onclick="openMessage(this)">
+اضغطي لقراءة الرسالة 2
+<p hidden>
+كل يوم يمر يجعلني أحبك أكثر.
+</p>
+</div>
+
+<div class="card" onclick="openMessage(this)">
+اضغطي لقراءة الرسالة 3
+<p hidden>
+وجودك يجعل الحياة أجمل.
+</p>
+</div>
+
+<div class="card" onclick="openMessage(this)">
+اضغطي لقراءة الرسالة 4
+<p hidden>
+أنتِ راحتي وسط زحام الدنيا.
+</p>
+</div>
+
+<div class="card" onclick="openMessage(this)">
+اضغطي لقراءة الرسالة 5
+<p hidden>
+ابتسامتك قادرة على تغيير يوم كامل.
+</p>
+</div>
+
+<div class="card" onclick="openMessage(this)">
+اضغطي لقراءة الرسالة 6
+<p hidden>
+أحب تفاصيلك الصغيرة قبل الكبيرة.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- أحلامنا -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">أحلامنا ✨</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>السفر</h3>
+<p>
+زيارة أماكن جميلة وصنع ذكريات لا تنسى.
+</p>
+</div>
+
+<div class="card">
+<h3>النجاح</h3>
+<p>
+أن نحقق أهدافنا ونفتخر بما وصلنا إليه.
+</p>
+</div>
+
+<div class="card">
+<h3>السعادة</h3>
+<p>
+أن نبقى سببًا في سعادة بعضنا دائمًا.
+</p>
+</div>
+
+<div class="card">
+<h3>المستقبل</h3>
+<p>
+أن تكون أيامنا القادمة أجمل من كل ما مضى.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- صندوق المفاجآت -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">صندوق المفاجآت 🎁</h2>
+
+<div style="text-align:center;">
+
+<button class="btn" onclick="randomLove()">
+
+اضغطي لمفاجأة جديدة ❤️
+
+</button>
+
+<h2 id="randomText"
+style="margin-top:40px;">
+</h2>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- اقتباسات -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">
+
+كلمات من القلب ❤️
+
+</h2>
+
+<div class="message">
+
+<p id="quote">
+
+أنتِ أجمل فصل في كتاب حياتي.
+
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+function openMessage(card){
+
+const msg = card.querySelector("p");
+
+msg.hidden = false;
+
+}
+
+const messages=[
+
+"أنتِ أجمل شيء حدث لي ❤️",
+
+"كل الطرق الجميلة تقود إليكِ ❤️",
+
+"وجودك نعمة أحمد الله عليها ❤️",
+
+"أنتِ سبب الكثير من ابتسامتي ❤️",
+
+"أحبك أكثر مما تتخيلين ❤️",
+
+"أنتِ الحكاية التي لا أمل من قراءتها ❤️",
+
+"كل يوم معك عيد ❤️",
+
+"أنتِ الراحة بعد التعب ❤️",
+
+"أنتِ أجمل من كل الكلمات ❤️",
+
+"أحبك اليوم وغدًا ودائمًا ❤️"
+
+];
+
+function randomLove(){
+
+const random=
+
+messages[Math.floor(
+Math.random()*messages.length
+)];
+
+document.getElementById(
+"randomText"
+).innerHTML=random;
+
+}
+
+const quotes=[
+
+"أنتِ أجمل فصل في كتاب حياتي.",
+
+"في عينيكِ وطن أريد البقاء فيه.",
+
+"كل شيء يصبح أجمل حين تكونين بقربي.",
+
+"أنتِ نبض القلب وسر الابتسامة.",
+
+"الحياة معكِ أجمل بكثير."
+
+];
+
+let q=0;
+
+setInterval(()=>{
+
+q++;
+
+if(q>=quotes.length){
+q=0;
+}
+
+document.getElementById(
+"quote"
+).innerHTML=
+quotes[q];
+
+},4000);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+<!-- ========================= -->
+<!-- عداد الحب الكامل -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">
+منذ بداية قصتنا ❤️
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h1 id="loveDays">0</h1>
+<p>يوم</p>
+</div>
+
+<div class="card">
+<h1 id="loveHours">0</h1>
+<p>ساعة</p>
+</div>
+
+<div class="card">
+<h1 id="loveMinutes">0</h1>
+<p>دقيقة</p>
+</div>
+
+<div class="card">
+<h1 id="loveSeconds">0</h1>
+<p>ثانية</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- 20 سبب إضافي -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">
+
+20 سبب إضافي أحبك من أجله ❤️
+
+</h2>
+
+<div class="cards">
+
+<div class="card">11- لأنك تعطين للحياة معنى.</div>
+<div class="card">12- لأن صوتك يطمئنني.</div>
+<div class="card">13- لأنك مخلصة.</div>
+<div class="card">14- لأنك تجعلينني أفضل.</div>
+<div class="card">15- لأنك مصدر إلهام.</div>
+<div class="card">16- لأنك قريبة من قلبي.</div>
+<div class="card">17- لأنك جميلة من الداخل والخارج.</div>
+<div class="card">18- لأنك تجعلين الأيام أخف.</div>
+<div class="card">19- لأنك تفهمينني دون كلام.</div>
+<div class="card">20- لأنك أنتِ.</div>
+<div class="card">21- لأنك تضحكين من قلبي.</div>
+<div class="card">22- لأنك تجعلينني أشتاق.</div>
+<div class="card">23- لأنك تجعلينني أحلم.</div>
+<div class="card">24- لأنك تجعلينني أؤمن بالحب.</div>
+<div class="card">25- لأنك مميزة جدًا.</div>
+<div class="card">26- لأن وجودك راحة.</div>
+<div class="card">27- لأن قلبك نقي.</div>
+<div class="card">28- لأنك أجمل هدية.</div>
+<div class="card">29- لأنك عالمي الخاص.</div>
+<div class="card">30- لأنني أحبك فقط.</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- لعبة القلوب -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">
+
+لعبة جمع القلوب ❤️
+
+</h2>
+
+<div style="text-align:center">
+
+<h2>
+
+النقاط:
+<span id="score">
+0
+</span>
+
+</h2>
+
+<div id="gameArea"
+style="
+height:400px;
+border-radius:20px;
+background:rgba(255,255,255,.1);
+position:relative;
+overflow:hidden;
+margin-top:30px;
+">
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- شريط الذكريات -->
+<!-- ========================= -->
+
+<section>
+
+<h2 class="title">
+
+ذكريات لا تنسى ✨
+
+</h2>
+
+<div class="message">
+
+<marquee scrollamount="8">
+
+❤️ أول رسالة ❤️ أول ضحكة ❤️ أول مكالمة ❤️ أول اهتمام ❤️ أول اشتياق ❤️ أجمل الأيام ❤️
+
+</marquee>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- نجوم الخلفية -->
+<!-- ========================= -->
+
+<div id="stars"></div>
+
+<style>
+
+.star{
+
+position:fixed;
+
+background:white;
+
+border-radius:50%;
+
+opacity:.7;
+
+animation:twinkle 2s infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes twinkle{
+
+50%{
+
+opacity:.2;
+
+}
+
+}
+
+.game-heart{
+
+position:absolute;
+
+font-size:35px;
+
+cursor:pointer;
+
+}
+
+</style>
+
+<script>
+
+/* ========================= */
+/* عداد الحب */
+/* ========================= */
+
+const loveDate =
+new Date("2026-04-11");
+
+function updateLoveTimer(){
+
+const now = new Date();
+
+const diff = now - loveDate;
+
+const days =
+Math.floor(diff/86400000);
+
+const hours =
+Math.floor(diff/3600000);
+
+const minutes =
+Math.floor(diff/60000);
+
+const seconds =
+Math.floor(diff/1000);
+
+document.getElementById(
+"loveDays"
+).innerHTML=days;
+
+document.getElementById(
+"loveHours"
+).innerHTML=hours;
+
+document.getElementById(
+"loveMinutes"
+).innerHTML=minutes;
+
+document.getElementById(
+"loveSeconds"
+).innerHTML=seconds;
+
+}
+
+setInterval(
+updateLoveTimer,
+1000
+);
+
+/* ========================= */
+/* لعبة القلوب */
+/* ========================= */
+
+let score = 0;
+
+function spawnHeart(){
+
+const game =
+document.getElementById(
+"gameArea"
+);
+
+const heart =
+document.createElement("div");
+
+heart.className =
+"game-heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=
+Math.random()*90+"%";
+
+heart.style.top=
+Math.random()*80+"%";
+
+heart.onclick=function(){
+
+score++;
+
+document.getElementById(
+"score"
+).innerHTML=score;
+
+heart.remove();
+
+};
+
+game.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},3000);
+
+}
+
+setInterval(
+spawnHeart,
+1000
+);
+
+/* ========================= */
+/* النجوم */
+/* ========================= */
+
+for(let i=0;i<100;i++){
+
+const star =
+document.createElement("div");
+
+star.className="star";
+
+let size =
+Math.random()*3+1;
+
+star.style.width=
+size+"px";
+
+star.style.height=
+size+"px";
+
+star.style.left=
+Math.random()*100+"vw";
+
+star.style.top=
+Math.random()*100+"vh";
+
+document.body.appendChild(
+star
+);
+
+}
+
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js');
+    });
+  }
+</script>
+
+<script src="sw.js"></script>
+</body>
+</html>
